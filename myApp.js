@@ -1,4 +1,6 @@
 require('dotenv').config();
+const mongoose = require('mongoose');
+
 mongoose.connect('mongodb+srv://emmanuelbila76_db_user:Ebila123@cluster0.3cvgyp4.mongodb.net/?appName=Cluster0', { useNewUrlParser: true, useUnifiedTopology: true });
 
 let Person;
@@ -68,3 +70,4 @@ exports.createManyPeople = createManyPeople;
 exports.removeById = removeById;
 exports.removeManyPeople = removeManyPeople;
 exports.queryChain = queryChain;
+
